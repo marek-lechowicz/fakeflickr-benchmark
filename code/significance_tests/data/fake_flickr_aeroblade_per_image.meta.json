@@ -1,0 +1,31 @@
+{
+  "script": "test_fake_flickr_paired.py",
+  "run_timestamp_utc": "2026-07-22T21:03:18.597233+00:00",
+  "seed": 1,
+  "calib_mode": "val",
+  "global_threshold": -0.02840423583984375,
+  "distance_metric": "lpips_vgg_2",
+  "repo_ids": [
+    "CompVis/stable-diffusion-v1-1",
+    "sd2-community/stable-diffusion-2-base",
+    "kandinsky-community/kandinsky-2-1"
+  ],
+  "image_size": 512,
+  "jpeg_quality": 90,
+  "batch_size": 4,
+  "generators": [
+    "sd_1_5",
+    "sd_3_5_large",
+    "sdxl_turbo",
+    "z_image_turbo",
+    "flux_1_dev",
+    "flux_fill_flux_1_dev",
+    "flux_fill_sd_3_5_large",
+    "flux_fill_real_rescaled"
+  ],
+  "dataset_root": "/absolute/path/to/FakeFlickr/data/fake-flickr",
+  "test_split": "/absolute/path/to/FakeFlickr/data/flickr30k_entities/test.txt",
+  "calib_split": "/absolute/path/to/FakeFlickr/data/flickr30k_entities/val.txt",
+  "work_dir": "/absolute/path/to/fake_flickr_sota/aeroblade/data/fake_flickr",
+  "n_per_image_rows": 16000
+}

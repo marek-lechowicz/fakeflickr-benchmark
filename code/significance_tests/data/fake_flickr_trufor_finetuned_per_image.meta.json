@@ -1,0 +1,5 @@
+{
+  "run_timestamp_utc": "2026-07-23T19:20:43.724714+00:00",
+  "n_per_image_rows": 3000,
+  "source": "pre-existing trufor_finetuned_results_<exp>.csv (verified exact match to paper: 0.78/0.95/0.96 mIoU)"
+}

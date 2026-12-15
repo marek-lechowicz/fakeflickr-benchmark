@@ -1,0 +1,19 @@
+{
+  "script": "validate_paired.py",
+  "run_timestamp_utc": "2026-07-22T23:57:31.818183+00:00",
+  "seed": 0,
+  "experiments": [
+    "flux_1_dev__vs__real",
+    "flux_fill_flux_1_dev__vs__flux_1_dev",
+    "flux_fill_flux_1_dev__vs__real",
+    "flux_fill_real_rescaled__vs__real",
+    "flux_fill_real_rescaled__vs__real_rescaled",
+    "flux_fill_sd_3_5_large__vs__real",
+    "flux_fill_sd_3_5_large__vs__sd_3_5_large",
+    "sd_1_5__vs__real",
+    "sd_3_5_large__vs__real",
+    "sdxl_turbo__vs__real",
+    "z_image_turbo__vs__real"
+  ],
+  "n_per_image_rows": 22000
+}

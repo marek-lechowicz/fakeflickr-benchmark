@@ -1,0 +1,27 @@
+{
+  "script": "test_fake_flickr_paired.py",
+  "run_timestamp_utc": "2026-07-22T20:50:41.050779+00:00",
+  "seed": 0,
+  "hf_model_repo": "OwensLab/commfor-model-224",
+  "ckpt_path": null,
+  "model_size": "small",
+  "input_size": 224,
+  "patch_size": 16,
+  "batch_size": 64,
+  "jpeg_quality": 90,
+  "real_dirname_override": null,
+  "generators": [
+    "sd_1_5",
+    "sdxl_turbo",
+    "flux_1_dev",
+    "sd_3_5_large",
+    "z_image_turbo",
+    "flux_fill_flux_1_dev",
+    "flux_fill_sd_3_5_large",
+    "flux_fill_real_rescaled"
+  ],
+  "dataset_root": "/absolute/path/to/FakeFlickr/data/fake-flickr",
+  "test_split": "/absolute/path/to/FakeFlickr/data/flickr30k_entities/test.txt",
+  "work_dir": "/absolute/path/to/fake_flickr_sota/Community-Forensics/data/fake_flickr",
+  "n_per_image_rows": 16000
+}

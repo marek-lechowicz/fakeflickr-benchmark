@@ -1,0 +1,15 @@
+{
+  "run_timestamp_utc": "2026-07-23T19:01:25.083269+00:00",
+  "n_per_image_rows": 12000,
+  "script": "test_fake_flickr_paired.py",
+  "architecture": "resnet50",
+  "checkpoint_batch": "resnet50_20260422-025022",
+  "checkpoints": {
+    "flux_1_dev": "/absolute/path/to/FakeFlickr/results/standard/resnet50_20260422-025022/resnet50_detector_flux_1_dev__vs__real_20260422-025022.pth",
+    "sd_3_5_large": "/absolute/path/to/FakeFlickr/results/standard/resnet50_20260422-025022/resnet50_detector_sd_3_5_large__vs__real_20260422-025022.pth",
+    "flux_fill_flux_1_dev": "/absolute/path/to/FakeFlickr/results/standard/resnet50_20260422-025022/resnet50_detector_flux_fill_flux_1_dev__vs__real_20260422-025022.pth",
+    "flux_fill_sd_3_5_large": "/absolute/path/to/FakeFlickr/results/standard/resnet50_20260422-025022/resnet50_detector_flux_fill_sd_3_5_large__vs__real_20260422-025022.pth",
+    "flux_fill_real_rescaled": "/absolute/path/to/FakeFlickr/results/standard/resnet50_20260422-025022/resnet50_detector_flux_fill_real_rescaled__vs__real_20260422-025022.pth",
+    "flux_fill_real_rescaled__vs__real_rescaled": "flux_fill_real_rescaled__vs__real_rescaled (mirror bonus)"
+  }
+}

@@ -1,0 +1,85 @@
+# Image Generation Configuration
+model: flux_fill  # Choose: flux_1_dev, sd_1_5, sdxl, sdxl_turbo, qwen_image, z_image_turbo, flux_2_klein, flux_fill (for inpainting)
+num_images: 100 # Number of images to generate (set to -1 to generate all)
+clean_previous_results: false  # Whether to delete previous outputs (applies only to specified model output path)
+enable_vram_optimizations: false  # Enable VRAM optimizations for Flux model (if applicable)
+batching:
+  enabled: true  # Enable batching of image generation requests
+  batch_size: 1  # Number of images to generate per batch
+inpainting:
+  is_inpainting: true  # Set to true for inpainting tasks
+  masks_path: "/absolute/path/to/scratch/masks_entities_ensemble_complement/real_rescaled/masks"  # Column name in annotations CSV that contains mask file paths
+
+# Prompt template - use column names from annotations CSV in curly braces
+prompt_template: "A realistic photo matching these descriptions: {descriptions}"
+
+# Paths
+annotations_path: /absolute/path/to/project/FakeFlickr/inpaintings/phrases_modified_complement.jsonl
+images_path: /absolute/path/to/scratch/for_inpaintings_complement/real_rescaled
+output_path: /absolute/path/to/scratch/outputs
+# alternative_output_image_paths: # List of alternative paths to check for existing images
+#   - /absolute/path/to/scratch/outputs
+#   - /absolute/path/to/project/batch/outputs
+
+# Anntoations/Captions settings
+captions_separator: " | "  # Separator for multiple captions in a single field 
+
+# Model-specific presets
+model_presets:
+  flux_1_dev:
+    guidance_scale: 2.5
+    num_inference_steps: 25
+    base_resolution: 1024
+  
+  sd_1_5:
+    guidance_scale: 7.5
+    num_inference_steps: 50
+    base_resolution: 512
+    mp1_aspect_ratio_buckets: true # use 1 megapixel resolution buckets but scaled to 512 base resolution
+
+  sdxl_turbo:
+    guidance_scale: 0.0 # turbo does not use guidance (https://huggingface.co/stabilityai/sdxl-turbo)
+    num_inference_steps: 2
+    base_resolution: 512
+    mp1_aspect_ratio_buckets: true # use buckets limited to max 1 megapixel resolutions
+  
+  sdxl:
+    guidance_scale: 4.5
+    num_inference_steps: 30
+    base_resolution: 1024
+    denoising_split: 0.8  # Fraction of steps for base model before refiner takes over
+    mp1_aspect_ratio_buckets: true # use buckets limited to max 1 megapixel resolutions
+
+  sd_3_5_large:
+    guidance_scale: 4.5
+    num_inference_steps: 28
+    base_resolution: 1024
+    mp1_aspect_ratio_buckets: true # use buckets limited to max 1 megapixel resolutions
+
+  sd_3_5_medium:
+    guidance_scale: 4.0
+    num_inference_steps: 30
+    base_resolution: 1024
+    mp1_aspect_ratio_buckets: true # use buckets limited to max 1 megapixel resolutions
+    
+  qwen_image:
+    guidance_scale: 1.0 # qwen-image warn: "classifier-free guidance is not enabled since no negative_prompt is provided"
+    num_inference_steps: 25
+    base_resolution: 1024
+
+  z_image_turbo:
+    guidance_scale: 0.0 # Guidance should be 0 for the Turbo models
+    num_inference_steps: 9
+    base_resolution: 1024
+
+  flux_2_klein:
+    guidance_scale: 1.0
+    num_inference_steps: 4
+    base_resolution: 1024
+    mp1_aspect_ratio_buckets: true # use buckets limited to max 1 megapixel resolutions
+
+  flux_fill:
+    guidance_scale: 30.0
+    num_inference_steps: 25
+    base_resolution: 1024 # not used, but kept for consistency
+

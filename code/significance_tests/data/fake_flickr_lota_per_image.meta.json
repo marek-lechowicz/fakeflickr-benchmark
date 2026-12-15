@@ -1,0 +1,98 @@
+{
+  "script": "test.py (via eval_trained_per_generator.sh)",
+  "run_timestamp_utc": "2026-07-22T23:44:01.738491+00:00",
+  "choices_per_generator": {
+    "flux_1_dev": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "flux_fill_flux_1_dev": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "flux_fill_real_rescaled": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "flux_fill_sd_3_5_large": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sd_1_5": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "sd_3_5_large": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "sdxl_turbo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "z_image_turbo": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "real_source": "real",
+  "checkpoints": {
+    "flux_1_dev": "results/train_on_flux_1_dev__vs__real/Network_best.pth",
+    "flux_fill_flux_1_dev": "results/train_on_flux_fill_flux_1_dev__vs__real/Network_best.pth",
+    "flux_fill_real_rescaled": "results/train_on_flux_fill_real_rescaled__vs__real/Network_best.pth",
+    "flux_fill_sd_3_5_large": "results/train_on_flux_fill_sd_3_5_large__vs__real/Network_best.pth",
+    "sd_1_5": "results/train_on_sd_1_5__vs__real/Network_best.pth",
+    "sd_3_5_large": "results/train_on_sd_3_5_large__vs__real/Network_best.pth",
+    "sdxl_turbo": "results/train_on_sdxl_turbo__vs__real/Network_best.pth",
+    "z_image_turbo": "results/train_on_z_image_turbo__vs__real/Network_best.pth"
+  },
+  "n_per_image_rows": 16000
+}

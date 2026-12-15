@@ -1,0 +1,16 @@
+{
+  "run_timestamp_utc": "2026-07-23T19:01:25.102601+00:00",
+  "n_per_image_rows": 12000,
+  "script": "test_fake_flickr_paired.py",
+  "architecture": "clip",
+  "checkpoint_batch": "clip_20260427-015859",
+  "note": "Requires transformers==4.45.0 to load (as pinned in generation/requirements.txt); transformers 5.x renames CLIPVisionModel's internal state_dict keys (adds a 'vision_model.' prefix) and fails to load these checkpoints at all.",
+  "checkpoints": {
+    "flux_1_dev": "/absolute/path/to/FakeFlickr/results/standard/clip_20260427-015859/clip_detector_flux_1_dev__vs__real_20260427-015859.pth",
+    "sd_3_5_large": "/absolute/path/to/FakeFlickr/results/standard/clip_20260427-015859/clip_detector_sd_3_5_large__vs__real_20260427-015859.pth",
+    "flux_fill_flux_1_dev": "/absolute/path/to/FakeFlickr/results/standard/clip_20260427-015859/clip_detector_flux_fill_flux_1_dev__vs__real_20260427-015859.pth",
+    "flux_fill_sd_3_5_large": "/absolute/path/to/FakeFlickr/results/standard/clip_20260427-015859/clip_detector_flux_fill_sd_3_5_large__vs__real_20260427-015859.pth",
+    "flux_fill_real_rescaled": "/absolute/path/to/FakeFlickr/results/standard/clip_20260427-015859/clip_detector_flux_fill_real_rescaled__vs__real_20260427-015859.pth",
+    "flux_fill_real_rescaled__vs__real_rescaled": "flux_fill_real_rescaled__vs__real_rescaled (mirror bonus)"
+  }
+}
